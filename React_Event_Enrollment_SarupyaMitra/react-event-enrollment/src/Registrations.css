@@ -1,0 +1,38 @@
+.registration-card {
+    display: block;
+    background-color: #ffffff;
+    padding: 18px 22px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+    color: #333333;
+    gap : 15px;
+}
+
+.registration-details {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #555555;
+}
+
+.registration-details span {
+    font-weight: 600;
+    color: #333333;
+}
+
+.cancel-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.2s ease;
+}
+
+.cancel-button:hover {
+    background-color: #b02a37;
+}
